@@ -1,4 +1,7 @@
-# bluefin-freeipa
+> [!IMPORTANT]
+> This repository is no longer maintained.  Go to [Fedora Mojo](https://github.com/personalcyber/fedora-mojo) for my current COSMIC build
+
+# Bluefin with Freeipa
 
 A custom [bootc](https://github.com/bootc-dev/bootc) image layered on [Bluefin](https://github.com/ublue-os/bluefin) (Universal Blue) that ships `freeipa-client` pre-installed, along with all required dependencies. The image is built and published automatically to GHCR via GitHub Actions and is designed so that an existing FreeIPA domain join survives `bootc` updates.
 
